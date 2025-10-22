@@ -1,0 +1,1 @@
+SELECT id, name, amount, status, created_date
